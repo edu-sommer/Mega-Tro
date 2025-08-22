@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1698373002 source:d:\dudu sommer\documentos\aula\programação\mega trô\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
